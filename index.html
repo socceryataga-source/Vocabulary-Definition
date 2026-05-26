@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vocabulary Definition Challenge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero-card">
+      <div class="hero-text">
+        <p class="eyebrow">Pair Vocabulary Activity</p>
+        <h1>Vocabulary Definition Challenge</h1>
+        <p class="lead">
+          Choose five words, paste or write three English hints, and help your partner guess the word.
+        </p>
+      </div>
+      <div class="score-panel" aria-live="polite">
+        <span class="score-label">Total Score</span>
+        <strong id="totalScore">0</strong>
+        <span class="score-max">/ 7</span>
+      </div>
+    </section>
+
+    <section class="instruction-card">
+      <div class="rule-block">
+        <span class="rule-number">1</span>
+        <p>Words 1–4: You may use AI or a translation app to make hints. Each correct answer is <strong>1 point</strong>.</p>
+      </div>
+      <div class="rule-block special">
+        <span class="rule-number">5</span>
+        <p>Word 5: Make the hints by yourself. A correct answer is <strong>3 points</strong>.</p>
+      </div>
+      <div class="rule-block">
+        <span class="rule-number">!</span>
+        <p>Do not say the answer word while reading the hints.</p>
+      </div>
+    </section>
+
+    <section class="tool-card">
+      <div class="toolbar">
+        <label>
+          Pair / Name
+          <input id="pairName" type="text" placeholder="例：A pair / 田中・佐藤" />
+        </label>
+        <button id="clearBtn" type="button">Reset</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="activity-table">
+          <thead>
+            <tr>
+              <th class="no-col">No.</th>
+              <th class="word-col">Word</th>
+              <th>Three English Hints</th>
+              <th class="correct-col">Correct?</th>
+              <th class="point-col">Points</th>
+            </tr>
+          </thead>
+          <tbody id="activityRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="prompt-card">
+      <h2>AI Prompt Example</h2>
+      <p class="prompt-text">
+        Make three simple English hints for the word. Use easy words. Do not use the answer word. Each hint should be one short sentence. Output only the three hints as bullet points.
+      </p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
